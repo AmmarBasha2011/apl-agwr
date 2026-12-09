@@ -3,7 +3,7 @@
  "package": "agwr",
  "version": "1.0.0",
  "title": "مكتبة agwr للغة APL",
- "description": "مكتبة agwr للغة APL. كلمات عربية للغة APL تلف حزمة agwr.",
+ "description": "الانحدار الجغرافي الموزون غير المتجانس بأسماء عربية: حساب المعاملات وتقدير القيم.",
  "entry": "agwr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
